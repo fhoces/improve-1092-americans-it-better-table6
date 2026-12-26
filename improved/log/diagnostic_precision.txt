@@ -1,0 +1,2 @@
+lpcemp_peeps: float c2-c5 0.14043098 (0.03438148); double c2-c5 0.14043100 (0.03438148)
+lpcemp_du_usa_mu: float c2-c5 0.07835816 (0.07201268); double c2-c5 0.07835822 (0.07201270)

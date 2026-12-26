@@ -1,0 +1,67 @@
+FROZEN NOTE, study 1092, "Americans Do IT Better: US Multinationals and the Productivity Miracle" (Bloom, Sadun, Van Reenen, American Economic Review 102(1), 2012, 167-201)
+Written before any regression of ours was run. Clock at writing: see the line "clock" at the end.
+
+1. Why this result carries the level
+The headline results of the article (Tables 1 to 5, UK establishment panel) use ONS microdata held on the ONS Virtual Micro Lab, by application only. They cannot run here.
+Table 6 (European firm-level panel) tests the abstract's last claim: [paraphrased in the public copy] that the US advantage in IT-related productivity comes mainly from tougher people-management practices.
+It is a result about the study's own technology (IT). Its data ship in the authors' package as a processed file (replicate.dta). Under the precedent of study 1817,
+a secondary result that runs from posted files can carry the level when the headline is private. A match on the authors' processed file is level 6, not 7.
+
+2. Main number (frozen)
+Table 6, column (4), page 196 of the AER article (page 196 calls column 4 the key column, the one with both sets of interactions; paraphrased in the public copy).
+Main number: the coefficient on People management x ln(C/L) (variable lpcemp_peeps) in column (4). Printed 0.1404***, standard error 0.0344, N 2,555.
+Companion cells of the same column, reported as checks, not as the main number: USA x ln(C/L) (lpcemp_du_usa_mu) printed 0.0784 (0.0720);
+MNE x ln(C/L) printed -0.0235 (0.0553); test USA x ln(C/L) = MNE x ln(C/L), p 0.2419; test USA = MNE, p 0.1264.
+The claim of the abstract rests on the comparison of column (2) and column (4): USA x ln(C/L) is 0.1790 (0.0733) in column (2) and falls to 0.0784 (0.0720)
+in column (4) once people management x IT enters. Column (2) cells are also checked.
+
+3. Match rule
+Main number: within 4 percent of 0.1404 and the same sign; standard error reported beside it. Stricter, reported for every cell of Table 6: does our value round to the printed
+four decimals (coefficients and standard errors), and does N equal the printed N. Number of clusters must equal the table note (720 firms in columns 2 to 8, 1,828 in column 1).
+Every cell of all 8 columns, the N and the p-values of the tests are compared with the printed table and with Table6.csv and table6_c2.log of the authors.
+
+4. Targets (free targets, named before any run)
+(a) Printed Table 6, AER 2012 page 196, read from the article PDF linked on the first author's research page (nbloom.people.stanford.edu/research, a Google Drive file, fetched 2026-12-26).
+(b) Table6.csv of the authors' package (esttab output, 4 decimals).
+(c) table6_c2.log of the authors' package (Stata log: full-precision coefficients, standard errors, F tests, N, clusters) as intermediate target for every column.
+
+5. Inputs
+replicate.dta, from openICPSR project 112490 version V1 (doi 10.3886/E112490V1), zip 112490-V1.zip sha256 fee1212f5c96cc768d21e36fe94098ebf794f657cf47806ee238e1fdd0c6e0c0,
+path inside the zip ADIB_Posted_Dec2011/European-Results/replicate.dta, sha256 cb6b40a1d870a3cc0deb01bfa5d1ae23a3b3c97e6522698813f14266318ebdd9. 9,815 rows, 35 variables.
+The authors' do-file Table6_C2.do (same folder of the zip) is the specification: our code is a Python translation of its Table 6 part.
+
+6. Choices the do-file and the paper leave to the translator (each with the option chosen)
+c1. Country by year dummies: egen cyear=group(cty year) then tab cyear, gen(cy). Built over all rows with cty and year non-missing (cty is a string; "" counts as missing).
+c2. Stata wildcards resolved against the variable order of the data after the generated variables: cy* = cyear and cy1..cyM (cyear is a linear combination of the dummies, so it is dropped as collinear);
+    public* = public, publicmiss; ldegree_t* = ldegree_t, ldegree_t_miss; lpcemp_ldegree_t* = lpcemp_ldegree_t, lpcemp_ldegree_t_miss; c2-c5 = c2 c3 c4 c5.
+c3. Single precision: c2 to c5 are made by "gen" with no type, so Stata stores them as float. Ours: compute cover^k in double and round to float32. Every variable stored as float in the file
+    is read as float32 and converted to double exactly. Regression arithmetic in double (as Stata).
+c4. Estimation sample per column: rows with all variables of the command non-missing, the absorbed variable and the cluster variable non-missing, the if condition (peeps non-missing) and,
+    for weighted columns, cover non-missing (Stata drops rows with missing weight). Rows with a zero or negative weight: none expected; checked and reported.
+c5. areg absorb(sic) (columns 1 to 4, 7, 8) and absorb(interview) (columns 5, 6): weighted within transformation by the absorbed group, then weighted least squares. Collinear columns are dropped
+    (rank check by pivoted QR, tolerance 1e-9 relative); which of a set of collinear dummies is dropped does not change the reported cells.
+c6. Weights [aw=cover] in columns 2 to 8; column 1 unweighted. Analytic weights rescaled to sum to N (no effect on coefficients or clustered standard errors).
+c7. Clustered standard errors by company_code, areg formula: V = q (X'WX)^-1 [sum over clusters of s_g s_g'] (X'WX)^-1, s_g = sum over the cluster's rows of w_i x_i e_i,
+    q = (N-1)/(N-K) * G/(G-1), with K = number of non-omitted regressors including the constant plus (number of absorbed groups minus 1).
+c8. Tests ("test a=b"): Wald F with 1 and G-1 degrees of freedom, p from the F distribution.
+c9. Coefficients for columns 5 and 6 on variables that are constant within firm (peeps, ldegree_t, ownership, public) are absorbed; printed as blank (Table 6) or o. (Table6.csv).
+
+7. Tests that must fail (each must NOT pass the match rule for the main number)
+t1. Column (4) without weights (OLS unweighted, same sample and controls).
+t2. Column (4) with peeps shuffled across firms (seeded permutation), lpcemp_peeps recomputed.
+t3. Column (4) without the industry fixed effects (constant only).
+And a check that our comparison code reports a failure when a target cell is changed by 0.01 (planted error).
+
+8. What I had seen of the result before writing this note
+The printed Table 6 of the AER article (all cells), Table6.csv of the authors (all cells), and the F-test and N lines of table6_c2.log. No coefficient line of the log was read yet,
+and no code of ours had run. The match therefore tests whether the posted code and data give the published table, not whether I can find it.
+
+9. Not rebuilt
+replicate.dta itself (built by the authors from the CEP management survey, Harte-Hanks IT data and BvD Amadeus accounts, which are not in the package and are licensed). Tables 1 to 5 (private UK data).
+clock: 2026-12-26 10:12:30 PST
+
+Added 2026-12-26 10:14 PST (after the first run; the note above is unchanged):
+- First run: columns 1 to 4, 7 and 8 matched every cell; the main number matched (0.1404, se 0.0344). Columns 5 and 6 (firm fixed effects) had every coefficient right and standard errors
+  about 0.09 percent too large. Cause: our rank check (choice c5) kept variables that are constant within firm (peeps, ldegree_t, ownership, listing), because their within-firm
+  deviations were rounding noise, not exact zeros; that raised K in choice c7. Fix: a regressor whose within-group deviations are below 1e-9 of its size is treated as zero and dropped,
+  which is what choice c5 states. After the fix every cell of all 8 columns matches. The main number did not move.

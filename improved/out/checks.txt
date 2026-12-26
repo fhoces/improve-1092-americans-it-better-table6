@@ -1,0 +1,265 @@
+Table 6 of Bloom, Sadun and Van Reenen (2012), run in Python from the authors' processed file replicate.dta
+Main number: column 4, People management x ln(C/L): ours 0.1404 (se 0.0344); printed 0.1404 (0.0344)
+PRINTED TABLE 6: 76 of 76 printed numbers (coefficient, standard error and stars together; N; firms; test p-values) as printed
+AUTHORS' Table6.csv: 62 of 62 cells equal at the file's digits
+AUTHORS' LOG: 99 of 99 coefficients and standard errors within 1e-5 relative (worst 2.60e-06); constant and country-year dummies not compared
+ALL CHECKS: 258 passed, 0 failed
+
+passed	MAIN Table 6 col 4 People management x ln(C/L): ours 0.140431 (se 0.034381), printed 0.1404 (0.0344); gap 0.022% (rule: within 4%, same sign)
+passed	printed col 2 lpcemp_du_usa_mu: ours 0.1790 (0.0733) **, printed 0.1790 (0.0733) **
+passed	printed col 4 lpcemp_du_usa_mu: ours 0.0784 (0.0720) , printed 0.0784 (0.0720) 
+passed	printed col 5 lpcemp_du_usa_mu: ours 0.0518 (0.0713) , printed 0.0518 (0.0713) 
+passed	printed col 6 lpcemp_du_usa_mu: ours 0.0192 (0.0785) , printed 0.0192 (0.0785) 
+passed	printed col 2 lpcemp_du_oth_mu: ours -0.0263 (0.0586) , printed -0.0263 (0.0586) 
+passed	printed col 4 lpcemp_du_oth_mu: ours -0.0235 (0.0553) , printed -0.0235 (0.0553) 
+passed	printed col 5 lpcemp_du_oth_mu: ours 0.0218 (0.0547) , printed 0.0218 (0.0547) 
+passed	printed col 6 lpcemp_du_oth_mu: ours 0.0235 (0.0550) , printed 0.0235 (0.0550) 
+passed	printed col 3 peeps: ours 0.0271 (0.0219) , printed 0.0271 (0.0219) 
+passed	printed col 4 peeps: ours 0.0271 (0.0219) , printed 0.0271 (0.0219) 
+passed	printed col 8 peeps: ours 0.1268 (0.0353) ***, printed 0.1268 (0.0353) ***
+passed	printed col 3 lpcemp_peeps: ours 0.1451 (0.0331) ***, printed 0.1451 (0.0331) ***
+passed	printed col 4 lpcemp_peeps: ours 0.1404 (0.0344) ***, printed 0.1404 (0.0344) ***
+passed	printed col 5 lpcemp_peeps: ours 0.1284 (0.0773) *, printed 0.1284 (0.0773) *
+passed	printed col 6 lpcemp_peeps: ours 0.0994 (0.0581) *, printed 0.0994 (0.0581) *
+passed	printed col 1 lcap: ours 0.2401 (0.0163) ***, printed 0.2401 (0.0163) ***
+passed	printed col 2 lcap: ours 0.1838 (0.0284) ***, printed 0.1838 (0.0284) ***
+passed	printed col 3 lcap: ours 0.1782 (0.0276) ***, printed 0.1782 (0.0276) ***
+passed	printed col 4 lcap: ours 0.1791 (0.0276) ***, printed 0.1791 (0.0276) ***
+passed	printed col 5 lcap: ours 0.2347 (0.0926) **, printed 0.2347 (0.0926) **
+passed	printed col 6 lcap: ours 0.2316 (0.0882) ***, printed 0.2316 (0.0882) ***
+passed	printed col 1 lemp: ours -0.0182 (0.0162) , printed -0.0182 (0.0162) 
+passed	printed col 2 lemp: ours 0.0421 (0.0360) , printed 0.0421 (0.0360) 
+passed	printed col 3 lemp: ours 0.0421 (0.0344) , printed 0.0421 (0.0344) 
+passed	printed col 4 lemp: ours 0.0409 (0.0349) , printed 0.0409 (0.0349) 
+passed	printed col 5 lemp: ours -0.2182 (0.2600) , printed -0.2182 (0.2600) 
+passed	printed col 6 lemp: ours -0.2347 (0.2497) , printed -0.2347 (0.2497) 
+passed	printed col 2 lpcemp: ours 0.1256 (0.0310) ***, printed 0.1256 (0.031) ***
+passed	printed col 3 lpcemp: ours 0.1430 (0.0284) ***, printed 0.1430 (0.0284) ***
+passed	printed col 4 lpcemp: ours 0.1463 (0.0303) ***, printed 0.1463 (0.0303) ***
+passed	printed col 5 lpcemp: ours -0.0493 (0.0596) , printed -0.0493 (0.0596) 
+passed	printed col 6 lpcemp: ours -0.2282 (0.1738) , printed -0.2282 (0.1738) 
+passed	printed col 1 du_usa_mu: ours 0.2548 (0.0438) ***, printed 0.2548 (0.0438) ***
+passed	printed col 2 du_usa_mu: ours 0.0779 (0.0481) , printed 0.0779 (0.0481) 
+passed	printed col 3 du_usa_mu: ours 0.1111 (0.0446) **, printed 0.1111 (0.0446) **
+passed	printed col 4 du_usa_mu: ours 0.0837 (0.0460) *, printed 0.0837 (0.046) *
+passed	printed col 7 du_usa_mu: ours 0.2601 (0.0742) ***, printed 0.2601 (0.0742) ***
+passed	printed col 8 du_usa_mu: ours 0.2150 (0.0732) ***, printed 0.2150 (0.0732) ***
+passed	printed col 1 du_oth_mu: ours 0.1909 (0.0304) ***, printed 0.1909 (0.0304) ***
+passed	printed col 2 du_oth_mu: ours 0.1597 (0.0363) ***, printed 0.1597 (0.0363) ***
+passed	printed col 3 du_oth_mu: ours 0.1604 (0.0355) ***, printed 0.1604 (0.0355) ***
+passed	printed col 4 du_oth_mu: ours 0.1618 (0.0357) ***, printed 0.1618 (0.0357) ***
+passed	printed col 7 du_oth_mu: ours 0.0492 (0.0596) , printed 0.0492 (0.0596) 
+passed	printed col 8 du_oth_mu: ours 0.0367 (0.0591) , printed 0.0367 (0.0591) 
+passed	printed col 2 ldegree_t: ours 0.0433 (0.0183) **, printed 0.0433 (0.0183) **
+passed	printed col 3 ldegree_t: ours 0.0375 (0.0184) **, printed 0.0375 (0.0184) **
+passed	printed col 4 ldegree_t: ours 0.0370 (0.0184) **, printed 0.0370 (0.0184) **
+passed	printed col 7 ldegree_t: ours 0.0585 (0.0293) **, printed 0.0585 (0.0293) **
+passed	printed col 8 ldegree_t: ours 0.0359 (0.0296) , printed 0.0359 (0.0296) 
+passed	printed col 6 lpcemp_ldegree_t: ours 0.0700 (0.0484) , printed 0.0700 (0.0484) 
+passed	printed col 1 N: ours 9463, printed 9463
+passed	printed col 2 N: ours 2555, printed 2555
+passed	printed col 3 N: ours 2555, printed 2555
+passed	printed col 4 N: ours 2555, printed 2555
+passed	printed col 5 N: ours 2555, printed 2555
+passed	printed col 6 N: ours 2555, printed 2555
+passed	printed col 7 N: ours 2555, printed 2555
+passed	printed col 8 N: ours 2555, printed 2555
+passed	printed col 1 firms (clusters): ours 1828, printed 1828
+passed	printed col 2 firms (clusters): ours 720, printed 720
+passed	printed col 3 firms (clusters): ours 720, printed 720
+passed	printed col 4 firms (clusters): ours 720, printed 720
+passed	printed col 5 firms (clusters): ours 720, printed 720
+passed	printed col 6 firms (clusters): ours 720, printed 720
+passed	printed col 7 firms (clusters): ours 720, printed 720
+passed	printed col 8 firms (clusters): ours 720, printed 720
+passed	printed col 2 p-value test lpcemp_du_usa_mu=lpcemp_du_oth_mu: ours 0.0189, printed 0.0189
+passed	printed col 4 p-value test lpcemp_du_usa_mu=lpcemp_du_oth_mu: ours 0.2419, printed 0.2419
+passed	printed col 5 p-value test lpcemp_du_usa_mu=lpcemp_du_oth_mu: ours 0.6360, printed 0.6360
+passed	printed col 6 p-value test lpcemp_du_usa_mu=lpcemp_du_oth_mu: ours 0.9565, printed 0.9565
+passed	printed col 1 p-value test du_usa_mu=du_oth_mu: ours 0.1789, printed 0.1789
+passed	printed col 2 p-value test du_usa_mu=du_oth_mu: ours 0.1206, printed 0.1206
+passed	printed col 3 p-value test du_usa_mu=du_oth_mu: ours 0.3094, printed 0.3094
+passed	printed col 4 p-value test du_usa_mu=du_oth_mu: ours 0.1264, printed 0.1264
+passed	printed col 7 p-value test du_usa_mu=du_oth_mu: ours 0.0095, printed 0.0095
+passed	printed col 8 p-value test du_usa_mu=du_oth_mu: ours 0.0253, printed 0.0253
+passed	Table6.csv col 1 lcap: ours 0.2401 (0.0163), authors 0.2401*** (0.0163)
+passed	Table6.csv col 2 lcap: ours 0.1838 (0.0284), authors 0.1838*** (0.0284)
+passed	Table6.csv col 3 lcap: ours 0.1782 (0.0276), authors 0.1782*** (0.0276)
+passed	Table6.csv col 4 lcap: ours 0.1791 (0.0276), authors 0.1791*** (0.0276)
+passed	Table6.csv col 5 lcap: ours 0.2347 (0.0926), authors 0.2347** (0.0926)
+passed	Table6.csv col 6 lcap: ours 0.2316 (0.0882), authors 0.2316*** (0.0882)
+passed	Table6.csv col 1 lemp: ours -0.0182 (0.0162), authors -0.0182 (0.0162)
+passed	Table6.csv col 2 lemp: ours 0.0421 (0.0360), authors 0.0421 (0.0360)
+passed	Table6.csv col 3 lemp: ours 0.0421 (0.0344), authors 0.0421 (0.0344)
+passed	Table6.csv col 4 lemp: ours 0.0409 (0.0349), authors 0.0409 (0.0349)
+passed	Table6.csv col 5 lemp: ours -0.2182 (0.2600), authors -0.2182 (0.2600)
+passed	Table6.csv col 6 lemp: ours -0.2347 (0.2497), authors -0.2347 (0.2497)
+passed	Table6.csv col 1 du_usa_mu: ours 0.2548 (0.0438), authors 0.2548*** (0.0438)
+passed	Table6.csv col 2 du_usa_mu: ours 0.0779 (0.0481), authors 0.0779 (0.0481)
+passed	Table6.csv col 3 du_usa_mu: ours 0.1111 (0.0446), authors 0.1111** (0.0446)
+passed	Table6.csv col 4 du_usa_mu: ours 0.0837 (0.0460), authors 0.0837* (0.0460)
+passed	Table6.csv col 7 du_usa_mu: ours 0.2601 (0.0742), authors 0.2601*** (0.0742)
+passed	Table6.csv col 8 du_usa_mu: ours 0.2150 (0.0732), authors 0.2150*** (0.0732)
+passed	Table6.csv col 1 du_oth_mu: ours 0.1909 (0.0304), authors 0.1909*** (0.0304)
+passed	Table6.csv col 2 du_oth_mu: ours 0.1597 (0.0363), authors 0.1597*** (0.0363)
+passed	Table6.csv col 3 du_oth_mu: ours 0.1604 (0.0355), authors 0.1604*** (0.0355)
+passed	Table6.csv col 4 du_oth_mu: ours 0.1618 (0.0357), authors 0.1618*** (0.0357)
+passed	Table6.csv col 7 du_oth_mu: ours 0.0492 (0.0596), authors 0.0492 (0.0596)
+passed	Table6.csv col 8 du_oth_mu: ours 0.0367 (0.0591), authors 0.0367 (0.0591)
+passed	Table6.csv col 2 lpcemp: ours 0.1256 (0.0310), authors 0.1256*** (0.0310)
+passed	Table6.csv col 3 lpcemp: ours 0.1430 (0.0284), authors 0.1430*** (0.0284)
+passed	Table6.csv col 4 lpcemp: ours 0.1463 (0.0303), authors 0.1463*** (0.0303)
+passed	Table6.csv col 5 lpcemp: ours -0.0493 (0.0596), authors -0.0493 (0.0596)
+passed	Table6.csv col 6 lpcemp: ours -0.2282 (0.1738), authors -0.2282 (0.1738)
+passed	Table6.csv col 2 lpcemp_du_usa_mu: ours 0.1790 (0.0733), authors 0.1790** (0.0733)
+passed	Table6.csv col 4 lpcemp_du_usa_mu: ours 0.0784 (0.0720), authors 0.0784 (0.0720)
+passed	Table6.csv col 5 lpcemp_du_usa_mu: ours 0.0518 (0.0713), authors 0.0518 (0.0713)
+passed	Table6.csv col 6 lpcemp_du_usa_mu: ours 0.0192 (0.0785), authors 0.0192 (0.0785)
+passed	Table6.csv col 2 lpcemp_du_oth_mu: ours -0.0263 (0.0586), authors -0.0263 (0.0586)
+passed	Table6.csv col 4 lpcemp_du_oth_mu: ours -0.0235 (0.0553), authors -0.0235 (0.0553)
+passed	Table6.csv col 5 lpcemp_du_oth_mu: ours 0.0218 (0.0547), authors 0.0218 (0.0547)
+passed	Table6.csv col 6 lpcemp_du_oth_mu: ours 0.0235 (0.0550), authors 0.0235 (0.0550)
+passed	Table6.csv col 2 ldegree_t: ours 0.0433 (0.0183), authors 0.0433** (0.0183)
+passed	Table6.csv col 3 ldegree_t: ours 0.0375 (0.0184), authors 0.0375** (0.0184)
+passed	Table6.csv col 4 ldegree_t: ours 0.0370 (0.0184), authors 0.0370** (0.0184)
+passed	Table6.csv col 7 ldegree_t: ours 0.0585 (0.0293), authors 0.0585** (0.0293)
+passed	Table6.csv col 8 ldegree_t: ours 0.0359 (0.0296), authors 0.0359 (0.0296)
+passed	Table6.csv col 3 peeps: ours 0.0271 (0.0219), authors 0.0271 (0.0219)
+passed	Table6.csv col 4 peeps: ours 0.0271 (0.0219), authors 0.0271 (0.0219)
+passed	Table6.csv col 8 peeps: ours 0.1268 (0.0353), authors 0.1268*** (0.0353)
+passed	Table6.csv col 3 lpcemp_peeps: ours 0.1451 (0.0331), authors 0.1451*** (0.0331)
+passed	Table6.csv col 4 lpcemp_peeps: ours 0.1404 (0.0344), authors 0.1404*** (0.0344)
+passed	Table6.csv col 5 lpcemp_peeps: ours 0.1284 (0.0773), authors 0.1284* (0.0773)
+passed	Table6.csv col 6 lpcemp_peeps: ours 0.0994 (0.0581), authors 0.0994* (0.0581)
+passed	Table6.csv col 5 o.peeps: omitted in ours: True
+passed	Table6.csv col 6 o.peeps: omitted in ours: True
+passed	Table6.csv col 5 o.ldegree_t: omitted in ours: True
+passed	Table6.csv col 6 o.ldegree_t: omitted in ours: True
+passed	Table6.csv col 6 lpcemp_ldegree_t: ours 0.0700 (0.0484), authors 0.0700 (0.0484)
+passed	Table6.csv col 1 N: ours 9463, authors 9463
+passed	Table6.csv col 2 N: ours 2555, authors 2555
+passed	Table6.csv col 3 N: ours 2555, authors 2555
+passed	Table6.csv col 4 N: ours 2555, authors 2555
+passed	Table6.csv col 5 N: ours 2555, authors 2555
+passed	Table6.csv col 6 N: ours 2555, authors 2555
+passed	Table6.csv col 7 N: ours 2555, authors 2555
+passed	Table6.csv col 8 N: ours 2555, authors 2555
+passed	log col 1: N ours 9463 log 9463; clusters ours 1828 log 1828
+passed	log col 1 lcap: ours 0.2400924 (0.01625169), log 0.2400924 (0.0162517)
+passed	log col 1 lemp: ours -0.01816174 (0.01623561), log -0.0181617 (0.0162356)
+passed	log col 1 du_usa_mu: ours 0.2548036 (0.04378735), log 0.2548036 (0.0437873)
+passed	log col 1 du_oth_mu: ours 0.1909089 (0.03039864), log 0.1909089 (0.0303986)
+passed	log col 1 public: ours -0.0761746 (0.05140118), log -0.0761746 (0.0514012)
+passed	log col 1 publicmiss: ours -7.506117 (5.083712), log -7.506117 (5.083712)
+passed	log col 1 test p-values: ours [0.1789], log [0.1789]
+passed	log col 2: N ours 2555 log 2555; clusters ours 720 log 720
+passed	log col 2 lcap: ours 0.1838343 (0.02835143), log 0.1838343 (0.0283514)
+passed	log col 2 lemp: ours 0.04214942 (0.03601476), log 0.0421494 (0.0360148)
+passed	log col 2 lpcemp: ours 0.1256459 (0.03101943), log 0.1256459 (0.0310194)
+passed	log col 2 lpcemp_du_usa_mu: ours 0.1790335 (0.07325174), log 0.1790335 (0.0732517)
+passed	log col 2 lpcemp_du_oth_mu: ours -0.02626628 (0.05862299), log -0.0262663 (0.058623)
+passed	log col 2 du_usa_mu: ours 0.0778771 (0.0480818), log 0.0778771 (0.0480818)
+passed	log col 2 du_oth_mu: ours 0.1596996 (0.03628033), log 0.1596996 (0.0362803)
+passed	log col 2 cover: ours 1.980038 (2.91264), log 1.980038 (2.912639)
+passed	log col 2 c2: ours -7.484452 (14.69198), log -7.484453 (14.69198)
+passed	log col 2 c3: ours 15.77097 (32.50812), log 15.77097 (32.50812)
+passed	log col 2 c4: ours -16.77168 (32.16525), log -16.77168 (32.16525)
+passed	log col 2 c5: ours 6.744741 (11.65433), log 6.744741 (11.65433)
+passed	log col 2 public: ours -0.1733223 (0.07096107), log -0.1733223 (0.0709611)
+passed	log col 2 publicmiss: ours -17.25851 (7.043325), log -17.25851 (7.043325)
+passed	log col 2 ldegree_t: ours 0.04332775 (0.01831967), log 0.0433278 (0.0183197)
+passed	log col 2 ldegree_t_miss: ours 4.419531 (1.858184), log 4.419531 (1.858184)
+passed	log col 2 test p-values: ours [0.0189, 0.1206], log [0.0189, 0.1206]
+passed	log col 3: N ours 2555 log 2555; clusters ours 720 log 720
+passed	log col 3 lcap: ours 0.1781919 (0.02761691), log 0.1781919 (0.0276169)
+passed	log col 3 lemp: ours 0.04212838 (0.03439272), log 0.0421284 (0.0343927)
+passed	log col 3 lpcemp: ours 0.1430327 (0.02838403), log 0.1430327 (0.028384)
+passed	log col 3 peeps: ours 0.02705858 (0.02192702), log 0.0270586 (0.021927)
+passed	log col 3 lpcemp_peeps: ours 0.1451326 (0.0330683), log 0.1451326 (0.0330683)
+passed	log col 3 du_usa_mu: ours 0.1110958 (0.04456829), log 0.1110958 (0.0445683)
+passed	log col 3 du_oth_mu: ours 0.1603758 (0.03545075), log 0.1603758 (0.0354507)
+passed	log col 3 cover: ours 3.021429 (2.908346), log 3.021429 (2.908346)
+passed	log col 3 c2: ours -12.47375 (14.71808), log -12.47375 (14.71808)
+passed	log col 3 c3: ours 25.33203 (32.50947), log 25.33203 (32.50947)
+passed	log col 3 c4: ours -24.91097 (32.07229), log -24.91097 (32.07229)
+passed	log col 3 c5: ours 9.313881 (11.58857), log 9.313881 (11.58857)
+passed	log col 3 public: ours -0.1771434 (0.0681316), log -0.1771434 (0.0681316)
+passed	log col 3 publicmiss: ours -17.67722 (6.757732), log -17.67722 (6.757732)
+passed	log col 3 ldegree_t: ours 0.0374685 (0.01835069), log 0.0374685 (0.0183507)
+passed	log col 3 ldegree_t_miss: ours 3.836991 (1.861015), log 3.836991 (1.861015)
+passed	log col 3 test p-values: ours [0.3094], log [0.3094]
+passed	log col 4: N ours 2555 log 2555; clusters ours 720 log 720
+passed	log col 4 lcap: ours 0.1790738 (0.02762457), log 0.1790738 (0.0276246)
+passed	log col 4 lemp: ours 0.04093035 (0.03487378), log 0.0409303 (0.0348738)
+passed	log col 4 lpcemp: ours 0.1463235 (0.03026681), log 0.1463235 (0.0302668)
+passed	log col 4 peeps: ours 0.02713625 (0.02189519), log 0.0271363 (0.0218952)
+passed	log col 4 lpcemp_peeps: ours 0.140431 (0.03438148), log 0.140431 (0.0343815)
+passed	log col 4 du_usa_mu: ours 0.08374137 (0.04604943), log 0.0837414 (0.0460494)
+passed	log col 4 du_oth_mu: ours 0.1618465 (0.03566598), log 0.1618465 (0.035666)
+passed	log col 4 lpcemp_du_usa_mu: ours 0.07835816 (0.07201268), log 0.0783582 (0.0720127)
+passed	log col 4 lpcemp_du_oth_mu: ours -0.02352983 (0.05531238), log -0.0235298 (0.0553124)
+passed	log col 4 cover: ours 2.919715 (2.90166), log 2.919715 (2.901659)
+passed	log col 4 c2: ours -11.94772 (14.68074), log -11.94772 (14.68074)
+passed	log col 4 c3: ours 24.19637 (32.41654), log 24.19637 (32.41654)
+passed	log col 4 c4: ours -23.83115 (31.97198), log -23.83115 (31.97198)
+passed	log col 4 c5: ours 8.939544 (11.55007), log 8.939544 (11.55007)
+passed	log col 4 public: ours -0.1740116 (0.06826209), log -0.1740116 (0.0682621)
+passed	log col 4 publicmiss: ours -17.36368 (6.771177), log -17.36368 (6.771177)
+passed	log col 4 ldegree_t: ours 0.03697693 (0.01838595), log 0.0369769 (0.018386)
+passed	log col 4 ldegree_t_miss: ours 3.7854 (1.864648), log 3.7854 (1.864648)
+passed	log col 4 test p-values: ours [0.2419, 0.1264], log [0.2419, 0.1264]
+passed	log col 5: N ours 2555 log 2555; clusters ours 720 log 720
+passed	log col 5 lcap: ours 0.2347449 (0.09264539), log 0.2347449 (0.0926454)
+passed	log col 5 lemp: ours -0.218158 (0.259967), log -0.218158 (0.259967)
+passed	log col 5 lpcemp: ours -0.04926513 (0.05962575), log -0.0492651 (0.0596258)
+passed	log col 5 lpcemp_du_usa_mu: ours 0.05182591 (0.07134538), log 0.0518259 (0.0713454)
+passed	log col 5 lpcemp_du_oth_mu: ours 0.02178512 (0.0547124), log 0.0217851 (0.0547124)
+passed	log col 5 lpcemp_peeps: ours 0.1283839 (0.07728397), log 0.1283839 (0.077284)
+passed	log col 5 cover: ours -3.735593 (3.362185), log -3.735593 (3.362185)
+passed	log col 5 c2: ours 16.64951 (15.41891), log 16.64951 (15.41891)
+passed	log col 5 c3: ours -31.98506 (31.32593), log -31.98506 (31.32593)
+passed	log col 5 c4: ours 27.83648 (29.00866), log 27.83648 (29.00866)
+passed	log col 5 c5: ours -9.030064 (10.03185), log -9.030064 (10.03185)
+passed	log col 5 test p-values: ours [0.636], log [0.636]
+passed	log col 6: N ours 2555 log 2555; clusters ours 720 log 720
+passed	log col 6 lcap: ours 0.2315622 (0.08816261), log 0.2315622 (0.0881626)
+passed	log col 6 lemp: ours -0.2346957 (0.2496764), log -0.2346957 (0.2496764)
+passed	log col 6 lpcemp: ours -0.2281685 (0.1737788), log -0.2281685 (0.1737788)
+passed	log col 6 lpcemp_du_usa_mu: ours 0.01921097 (0.07853401), log 0.019211 (0.078534)
+passed	log col 6 lpcemp_du_oth_mu: ours 0.02348118 (0.05499037), log 0.0234812 (0.0549904)
+passed	log col 6 lpcemp_peeps: ours 0.09944934 (0.05813369), log 0.0994493 (0.0581337)
+passed	log col 6 lpcemp_ldegree_t: ours 0.07004993 (0.04840347), log 0.0700499 (0.0484035)
+passed	log col 6 lpcemp_ldegree_t_miss: ours 7.155237 (4.94904), log 7.155237 (4.94904)
+passed	log col 6 cover: ours -3.670605 (3.296793), log -3.670605 (3.296793)
+passed	log col 6 c2: ours 16.70272 (15.35683), log 16.70272 (15.35683)
+passed	log col 6 c3: ours -32.71489 (31.41235), log -32.71489 (31.41235)
+passed	log col 6 c4: ours 28.83804 (29.17558), log 28.83804 (29.17558)
+passed	log col 6 c5: ours -9.429641 (10.10178), log -9.429641 (10.10178)
+passed	log col 6 test p-values: ours [0.9565], log [0.9565]
+passed	log col 7: N ours 2555 log 2555; clusters ours 720 log 720
+passed	log col 7 du_usa_mu: ours 0.2601483 (0.07420995), log 0.2601483 (0.07421)
+passed	log col 7 du_oth_mu: ours 0.04923354 (0.05959688), log 0.0492335 (0.0595969)
+passed	log col 7 ldegree_t: ours 0.05846145 (0.02925789), log 0.0584615 (0.0292579)
+passed	log col 7 ldegree_t_miss: ours 5.777345 (2.971128), log 5.777345 (2.971128)
+passed	log col 7 cover: ours -11.14722 (5.406961), log -11.14722 (5.406961)
+passed	log col 7 c2: ours 56.97456 (27.97066), log 56.97456 (27.97066)
+passed	log col 7 c3: ours -125.2813 (61.34717), log -125.2813 (61.34717)
+passed	log col 7 c4: ours 121.6113 (59.77895), log 121.6113 (59.77895)
+passed	log col 7 c5: ours -43.22005 (21.3527), log -43.22005 (21.3527)
+passed	log col 7 test p-values: ours [0.0095], log [0.0095]
+passed	log col 8: N ours 2555 log 2555; clusters ours 720 log 720
+passed	log col 8 du_usa_mu: ours 0.214958 (0.07321346), log 0.214958 (0.0732135)
+passed	log col 8 du_oth_mu: ours 0.03669361 (0.05905278), log 0.0366936 (0.0590528)
+passed	log col 8 peeps: ours 0.1268283 (0.03534295), log 0.1268283 (0.0353429)
+passed	log col 8 ldegree_t: ours 0.03591955 (0.02959181), log 0.0359196 (0.0295918)
+passed	log col 8 ldegree_t_miss: ours 3.496314 (3.005571), log 3.496314 (3.005571)
+passed	log col 8 cover: ours -11.02126 (5.419971), log -11.02126 (5.419971)
+passed	log col 8 c2: ours 55.48268 (27.88395), log 55.48268 (27.88395)
+passed	log col 8 c3: ours -120.1163 (60.98252), log -120.1163 (60.98252)
+passed	log col 8 c4: ours 114.9918 (59.33674), log 114.9918 (59.33675)
+passed	log col 8 c5: ours -40.37969 (21.17855), log -40.37969 (21.17855)
+passed	log col 8 test p-values: ours [0.0253], log [0.0253]
+passed	must fail, t1 no weights: col 4 People management x ln(C/L) 0.1157, gap 17.6% from printed 0.1404
+passed	must fail, t2 people management shuffled across firms: col 4 People management x ln(C/L) -0.0114, gap 108.1% from printed 0.1404
+passed	must fail, t3 no industry fixed effects: col 4 People management x ln(C/L) 0.1143, gap 18.6% from printed 0.1404
+passed	must fail, planted error: printed main number moved by 0.01 to 0.1504; comparison says match: False

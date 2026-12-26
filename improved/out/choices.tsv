@@ -1,0 +1,12 @@
+choice	option taken	where in the paper or the authors' code	effect
+Main number	Table 6 column 4, People management x ln(C/L)	AER 2012 p. 196: "Column 4 is the key column"	frozen before any run
+Country by year dummies	egen group(cty year), one dummy per group, built over all rows with country and year	Table6_C2.do (Table 6 part); table note p. 196	none on reported cells
+Stata wildcards	cy* includes cyear; public* = public, publicmiss; ldegree_t* = ldegree_t, ldegree_t_miss; lpcemp_ldegree_t* likewise	Table6_C2.do; variable order of replicate.dta	cyear is collinear with the dummies and is dropped or kept without effect on reported cells
+Single precision	cover^2 to cover^5 stored as float32, as Stata's gen does	Table6_C2.do gen lines	diagnostic: changes the main number in the 8th decimal
+Estimation sample	rows with every variable of the command, the absorbed and cluster variables and the weight non-missing; if peeps non-missing	Table6_C2.do; Stata's rule	N 9,463 and 2,555 as printed
+Fixed effects	absorbed by weighted within transformation: industry (sic) in columns 1-4, 7, 8; firm (interview) in columns 5, 6	Table6_C2.do ab(); table note p. 196	none
+Collinear and absorbed regressors	dropped in the order of the command; a regressor constant within the absorbed groups is dropped	Stata's areg; footnote 52 p. 196	needed for the standard errors of columns 5 and 6 (see report section 4)
+Weights	analytic weights cover in columns 2-8, none in column 1, rescaled to sum to N	Table6_C2.do [aw=cover]; table note p. 196	none on coefficients or clustered errors
+Clustered errors	by company_code; small-sample factor (N-1)/(N-K) x G/(G-1), K counting the absorbed groups	Stata's areg; table note p. 196 "clustered by firm"	matches the log to 7 digits
+Tests	Wald F(1, G-1)	Table6_C2.do test lines	p-values as printed
+Stars	t distribution with G-1 degrees of freedom; 10, 5 and 1 percent	esttab starlevels in Table6_C2.do	stars as printed
