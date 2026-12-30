@@ -5,8 +5,8 @@
 | Study | Americans Do IT Better: US Multinationals and the Productivity Miracle |
 | Authors | Nicholas Bloom, Raffaella Sadun, John Van Reenen, 2012 |
 | Version used | American Economic Review 102(1), 167-201, February 2012 (https://doi.org/10.1257/aer.102.1.167), read from the copy linked on the first author's research page. Earlier version: NBER Working Paper 13085, 2007. |
-| Census score before | 4 of 7: the main data are private (UK establishment data on the ONS Virtual Micro Lab, by application), and the code needs licensed software (Stata) |
-| Census score after | 6 of 7: Table 6 runs from the authors' processed file and matches; marks "our code", "the authors' processed data", "a secondary output" |
+| Census score before | 3 of 6: the main data are private (UK establishment data on the ONS Virtual Micro Lab, by application), and the code needs licensed software (Stata) |
+| Census score after | 5 of 6: Table 6 runs from the authors' processed file and matches; marks "our code", "the authors' processed data", "a secondary output" |
 | Date | 26 December 2026 |
 | Done by | Claude Opus 5.5, under the census project's improvement protocol |
 | Cost | 4.10 dollars at API list prices: 2.39 for the searches, the code and its checks and 1.71 for the second check and this repository |
